@@ -334,7 +334,7 @@
       <div class="card pad prose">
         ${sections.filter(([k]) => p.sec[k]).map(([k, t], i) => `<details ${i < 2 ? "open" : ""}><summary>${t}</summary><p>${esc(p.sec[k])}</p></details>`).join("")}
         ${kier ? `<p class="small muted" style="margin-top:12px">Kierownik studiów: ${esc(kier)}</p>` : ""}
-        <p class="small muted">Źródła: podyplomowe.informatyka.agh.edu.pl, sylabusy.agh.edu.pl (stan na ${esc(O.generated)}).</p>
+        <p class="small muted">Źródła: podyplomowe.informatyka.agh.edu.pl, sylabusy.agh.edu.pl.</p>
       </div>`;
     const pt = $("#paths");
     if (pt) pt.onclick = (e) => { const b = e.target.closest("[data-i]"); if (!b) return; state.path[id] = +b.dataset.i; viewProgram(id); };
@@ -656,7 +656,6 @@
     apply(saved);
     document.querySelectorAll("[data-theme-set]").forEach((b) => (b.onclick = () => { apply(b.dataset.themeSet); try { localStorage.setItem("pgw-theme", b.dataset.themeSet); } catch (e) { /* ignoruj */ } }));
   }
-  $("#foot").innerHTML = `Dane: <a href="https://podyplomowe.informatyka.agh.edu.pl" target="_blank" rel="noopener">podyplomowe.informatyka.agh.edu.pl</a> i <a href="https://sylabusy.agh.edu.pl/pl/1/2/22/0/6/63" target="_blank" rel="noopener">sylabusy.agh.edu.pl</a> (rok 2026/2027), pobrane ${esc(O.generated)}. Przypisanie przedmiotów do kompetencji i ról jest heurystyczne (reguły na nazwach przedmiotów). Odświeżenie danych: <code>python3 scripts/scrape.py</code>.`;
   window.addEventListener("hashchange", route);
   initTheme(); initChat(); route();
 })();
