@@ -5,9 +5,9 @@ window.OFFER = {
   {
    "id": "ads",
    "sylId": "173",
-   "name": "Analiza danych – Data Science",
+   "name": "Analiza danych – Data Science (online)",
    "sylUrl": "https://sylabusy.agh.edu.pl/pl/1/2/22/1/6/63/173",
-   "pdf": "https://sylabusy.agh.edu.pl/public/api/education-program-document/show/26-adsp-p-s-hyb",
+   "pdf": "https://sylabusy.agh.edu.pl/public/api/education-program-document/show/26-adsp-p-s-onl",
    "sylDesc": {},
    "semesters": [
     {
@@ -243,8 +243,239 @@ window.OFFER = {
       "opłaty": "Cena studiów przy opłacie jednorazowej: 10 600 zł Cena studiów przy opłatach semestralnych: - I semestr - 6 600 zł - II semestr - 4 300 zł Opłata wpisowa (odliczana od ceny czesnego): 100 zł** **Dane do przelewu Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie, Wydział Informatyki al. Mickiewicza 30, 30-059 Kraków Nr konta: 55 1240 2294 1111 0010 9554 7623 Bank Pekao S.A. Kraków Z dopiskiem: wpisowe ADDS, PD-240000-00016-P01, imię i nazwisko FAQ - NAJCZĘŚCIEJ ZADAWANE PYTANIA Czy studia są odpowiednie dla osób spoza branży IT? Tak. Program został przygotowany również z myślą o osobach, które chcą rozpocząć rozwój w obszarze analizy danych lub zmienić ścieżkę zawodową. Ważniejsze od wcześniejszego doświadczenia programistycznego są motywacja, analityczne myślenie i gotowość do nauki. Jakie możliwości zawodowe dają studia? Studia mogą stanowić wsparcie w rozwoju kariery w obszarach związanych z analizą danych, business intelligence, raportowaniem, przetwarzaniem danych, automatyzacją procesów analitycznych czy uczeniem maszynowym. Kompetencje zdobyte podczas studiów znajdują zastosowanie w wielu branżach - od IT i finansów po marketing, przemysł, medycynę czy administrację. Czy studia wymagają dużej ilości matematyki? Program obejmuje wybrane zagadnienia statystyczne i analityczne, jednak nacisk położony jest przede wszystkim na praktyczne rozumienie metod analizy danych i ich zastosowanie w pracy projektowej. Czy studia można pogodzić z pracą zawodową? Tak. Weekendowa organizacja zajęć oraz elastyczna forma realizacji programu zostały przygotowane z myślą o osobach aktywnych zawodowo. Czy projekt dyplomowy można dostosować do własnych zainteresowań zawodowych? Tak. Tematyka projektu może być związana z indywidualnymi zainteresowaniami uczestnika lub obszarem, w którym planuje rozwijać swoją karierę zawodową. Czy kierunek koncentruje się wyłącznie na branży IT? Nie. Analiza danych znajduje dziś zastosowanie w niemal każdej branży, dlatego program uwzględnia uniwersalne kompetencje możliwe do wykorzystania w różnych środowiskach zawodowych i organizacyjnych. ------------------------------------ Zapoznaj się z Regulaminem studiów podyplomowych Akademii Górniczo-Hutniczej Cena: 10600 PLN Rejestracja zakończona",
       "organizacja": "Czas trwania : 2 semestry Tryb zajęć: on-line Formuła zajęć: weekendowa"
      },
-     "hoursDeclared": null
+     "hoursDeclared": null,
+     "payments": {
+      "semesters": [
+       6600,
+       4300
+      ],
+      "creditedFee": 100
+     },
+     "schedule": "Zajęcia odbywają się online w weekendy przez dwa semestry."
+    }
+   ],
+   "familyId": "ads"
+  },
+  {
+   "id": "ads-hybrydowe",
+   "sylId": "173",
+   "name": "Analiza danych – Data Science (hybrydowe)",
+   "sylUrl": "https://sylabusy.agh.edu.pl/pl/1/2/22/1/6/63/173",
+   "pdf": "https://sylabusy.agh.edu.pl/public/api/education-program-document/show/26-adsp-p-s-hyb",
+   "sylDesc": {},
+   "semesters": [
+    {
+     "caption": "Lista przedmiotów specjalnościowych - Ścieżka hybrydowa - Semestr zimowy, 2026/2027",
+     "subjects": [
+      {
+       "name": "Wprowadzenie do analizy danych i data science",
+       "group": null,
+       "hours": {
+        "Wykład": 4
+       },
+       "remote": 4,
+       "ects": 1.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Statystyka",
+       "group": null,
+       "hours": {
+        "Wykład": 8,
+        "Ćwiczenia laboratoryjne": 12
+       },
+       "remote": 8,
+       "ects": 3.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Bazy danych",
+       "group": null,
+       "hours": {
+        "Wykład": 8,
+        "Ćwiczenia laboratoryjne": 16
+       },
+       "remote": 8,
+       "ects": 4.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Programowanie w języku Python",
+       "group": null,
+       "hours": {
+        "Wykład": 8,
+        "Ćwiczenia laboratoryjne": 20
+       },
+       "remote": 8,
+       "ects": 4.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Eksploracja danych",
+       "group": null,
+       "hours": {
+        "Wykład": 8,
+        "Ćwiczenia laboratoryjne": 8
+       },
+       "remote": 8,
+       "ects": 3.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Ekstrakcja danych ze źródeł internetowych",
+       "group": null,
+       "hours": {
+        "Ćwiczenia laboratoryjne": 8
+       },
+       "remote": 0,
+       "ects": 2.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Seminarium",
+       "group": null,
+       "hours": {
+        "Zajęcia seminaryjne": 4
+       },
+       "remote": 4,
+       "ects": 0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      }
+     ],
+     "groups": []
     },
+    {
+     "caption": "Lista przedmiotów specjalnościowych - Ścieżka hybrydowa - Semestr letni, 2026/2027",
+     "subjects": [
+      {
+       "name": "Uczenie maszynowe",
+       "group": null,
+       "hours": {
+        "Wykład": 8,
+        "Ćwiczenia laboratoryjne": 16
+       },
+       "remote": 8,
+       "ects": 4.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Hurtownie danych",
+       "group": null,
+       "hours": {
+        "Wykład": 4,
+        "Ćwiczenia laboratoryjne": 4
+       },
+       "remote": 4,
+       "ects": 2.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Analiza dużych zbiorów danych w środowisku Spark",
+       "group": null,
+       "hours": {
+        "Wykład": 4,
+        "Ćwiczenia laboratoryjne": 8
+       },
+       "remote": 4,
+       "ects": 3.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Analiza danych tekstowych",
+       "group": null,
+       "hours": {
+        "Wykład": 2,
+        "Ćwiczenia laboratoryjne": 4
+       },
+       "remote": 2,
+       "ects": 1.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Sieci społeczne",
+       "group": null,
+       "hours": {
+        "Wykład": 2,
+        "Ćwiczenia laboratoryjne": 4
+       },
+       "remote": 2,
+       "ects": 1.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Analiza danych przestrzennych",
+       "group": null,
+       "hours": {
+        "Wykład": 2,
+        "Ćwiczenia laboratoryjne": 4
+       },
+       "remote": 2,
+       "ects": 1.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Wizualizacja dużych zbiorów danych",
+       "group": null,
+       "hours": {
+        "Wykład": 4,
+        "Ćwiczenia laboratoryjne": 8
+       },
+       "remote": 4,
+       "ects": 2.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Prawne aspekty analizy danych",
+       "group": null,
+       "hours": {
+        "Wykład": 2
+       },
+       "remote": 2,
+       "ects": 1.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Seminarium",
+       "group": null,
+       "hours": {
+        "Zajęcia seminaryjne": 8
+       },
+       "remote": 8,
+       "ects": 3.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      },
+      {
+       "name": "Projekt dyplomowy",
+       "group": null,
+       "hours": {
+        "Ćwiczenia projektowe": 12
+       },
+       "remote": 12,
+       "ects": 4.0,
+       "ver": "Zaliczenie",
+       "obl": "Obowiązkowy"
+      }
+     ],
+     "groups": []
+    }
+   ],
+   "offers": [
     {
      "slug": "sp-adds-hybryda1",
      "name": "Analiza Danych - Data Science (hybrydowe)",
@@ -266,9 +497,18 @@ window.OFFER = {
       "rekrutacja": "Rekrutacja na studia rozpocznie się 26 maja 2026 r. o godzinie 12.00. JAK SIĘ ZAPISAĆ? Aby zapisać się na studia należy założyć konto kliknij tutaj . Jeśli już posiadasz konto możesz pominąć ten krok. Po utworzeniu konta → Zapisz się na studia (po starcie rekrutacji, na górze strony wybranego kierunku pojawi się klawisz do zapisu). Poczekaj na automatyczne potwierdzenie Twojego zgłoszenia z naszego systemu i następnie wypełnij elektroniczny formularz rekrutacyjny. Dołącz: - skan dyplomu ukończenia studiów wyższych* - potwierdzenie wniesienia opłaty wpisowej ** Poczekaj na potwierdzenie kwalifikacji i uruchomienia studiów. Po otrzymaniu e-maila dokonaj wpłaty za studia we wskazanym terminie. Prześlij lub dostarcz nam oryginały dokumentów przed uruchomieniem studiów. Przyjdź na pierwsze zajęcia! * Dyplom ukończenia studiów za granicą należy przedłożyć wraz z legalizacją konsularną albo klauzulą apostille oraz tłumaczeniem przysięgłym.",
       "opłaty": "Cena studiów przy opłacie jednorazowej: 11 300 zł Cena studiów przy opłatach semestralnych: - I semestr - 7 000 zł - II semestr - 4 600 zł Opłata wpisowa (odliczana od ceny czesnego): 100 zł ** **Dane do przelewu Akademia Górniczo-Hutnicza im. Stanisława Staszica w Krakowie, Wydział Informatyki al. Mickiewicza 30, 30-059 Kraków Nr konta: 55 1240 2294 1111 0010 9554 7623 Bank Pekao S.A. Kraków Z dopiskiem: wpisowe ADDS, PD-240000-00016-P01, imię i nazwisko FAQ - NAJCZĘŚCIEJ ZADAWANE PYTANIA Czy studia są odpowiednie dla osób spoza branży IT? Tak. Program został przygotowany również z myślą o osobach, które chcą rozpocząć rozwój w obszarze analizy danych lub zmienić ścieżkę zawodową. Ważniejsze od wcześniejszego doświadczenia programistycznego są motywacja, analityczne myślenie i gotowość do nauki. Jakie możliwości zawodowe dają studia? Studia mogą stanowić wsparcie w rozwoju kariery w obszarach związanych z analizą danych, business intelligence, raportowaniem, przetwarzaniem danych, automatyzacją procesów analitycznych czy uczeniem maszynowym. Kompetencje zdobyte podczas studiów znajdują zastosowanie w wielu branżach - od IT i finansów po marketing, przemysł, medycynę czy administrację. Czy studia wymagają posiadania wiedzy z dziedziny matematyki? Program obejmuje wybrane zagadnienia statystyczne i analityczne, jednak nacisk położony jest przede wszystkim na praktyczne rozumienie metod analizy danych i ich zastosowanie w pracy projektowej. Czy studia można pogodzić z pracą zawodową? Tak. Weekendowa organizacja zajęć oraz elastyczna forma realizacji programu zostały przygotowane z myślą o osobach aktywnych zawodowo. Czy projekt dyplomowy można dostosować do własnych zainteresowań zawodowych? Tak. Tematyka projektu może być związana z indywidualnymi zainteresowaniami uczestnika lub obszarem, w którym planuje rozwijać swoją karierę zawodową. Czy kierunek koncentruje się wyłącznie na branży IT? Nie. Analiza danych znajduje dziś zastosowanie w niemal każdej branży, dlatego program uwzględnia uniwersalne kompetencje możliwe do wykorzystania w różnych środowiskach zawodowych i organizacyjnych. ------------------------------------ Zapoznaj się z Regulaminem studiów podyplomowych Akademii Górniczo-Hutniczej Cena: 11300 PLN Rejestracja zakończona"
      },
-     "hoursDeclared": null
+     "hoursDeclared": null,
+     "payments": {
+      "semesters": [
+       7000,
+       4600
+      ],
+      "creditedFee": 100
+     },
+     "schedule": "Zjazdy odbywają się w soboty i niedziele przez dwa semestry. Laboratoria są w pracowniach AGH w Krakowie, a pozostałe zajęcia online."
     }
-   ]
+   ],
+   "familyId": "ads"
   },
   {
    "id": "ak",

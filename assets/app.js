@@ -946,20 +946,7 @@
   }
   function initTheme() {
     const systemTheme = matchMedia("(prefers-color-scheme: dark)");
-    let saved, palette = "blue";
-    try { palette = localStorage.getItem("pgw-palette") === "green" ? "green" : "blue"; } catch {}
-    function applyPalette() {
-      document.documentElement.dataset.palette = palette;
-      document.querySelector('meta[name="theme-color"]').content = palette === "green" ? "#193d35" : "#203f60";
-      document.querySelectorAll('input[name="palette"]').forEach(radio => { radio.checked = radio.value === palette; });
-    }
-    appearance.addEventListener("change", (event) => {
-      if (event.target.name !== "palette") return;
-      palette = event.target.value;
-      try { localStorage.setItem("pgw-palette", palette); } catch {}
-      applyPalette();
-    });
-    applyPalette();
+    let saved;
     try { saved = localStorage.getItem("pgw-theme"); } catch {}
     const toggle = $("#toggleTheme");
     function apply() {
