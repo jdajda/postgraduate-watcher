@@ -1,0 +1,339 @@
+.program-head,
+.profile-intro {
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.program-head h1 {
+  max-width: 34ch;
+  font-size: clamp(1.75rem, 3.2vw, 2.8rem);
+  line-height: 1.1;
+  letter-spacing: -.035em;
+}
+
+.program-head > p,
+.profile-descriptions p {
+  max-width: 78ch;
+  line-height: 1.6;
+}
+
+.program-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .9rem 2.75rem;
+  margin: .25rem 0;
+  border-block: 1px solid var(--border);
+  padding: 1rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.program-facts dt {
+  color: var(--text-2);
+  font-size: .85rem;
+}
+
+.program-facts dd {
+  margin: .2rem 0 0;
+  color: var(--text);
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.program-extra {
+  margin: 0 0 1.25rem;
+  border-top: 0;
+  padding-top: 0;
+}
+
+.profile-intro,
+.detail-panel {
+  margin-top: .85rem;
+  min-width: 0;
+}
+
+.profile-intro h2,
+.panel-body > h3:first-child {
+  margin-top: 0;
+}
+
+.profile-intro .muted {
+  margin-block: .5rem .9rem;
+}
+
+.offer-schedule,
+.guide-alternative {
+  margin: 0;
+  color: var(--text-2);
+}
+
+.guide-alternative {
+  margin-top: .75rem;
+  font-size: .9rem;
+}
+
+.payment-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 2.25rem;
+  margin: .5rem 0;
+}
+
+.payment-options dt,
+.payment-details p {
+  font-size: .9rem;
+  color: var(--text-2);
+}
+
+.payment-options dd {
+  margin: .15rem 0 0;
+  font-weight: 600;
+}
+
+.payment-details p {
+  margin: .5rem 0;
+}
+
+.plan-sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin: 0 0 .75rem;
+}
+
+.profile-descriptions details,
+.inner-panel {
+  border-top: 1px solid var(--border);
+}
+
+.profile-descriptions summary,
+.inner-panel > summary {
+  padding: .75rem 0;
+  font-weight: 500;
+}
+
+.detail-panel > summary {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+  padding: 1rem clamp(1rem, 2.5vw, 1.65rem);
+  min-height: 3.25rem;
+  font-size: 1.02rem;
+  font-weight: 600;
+  list-style: none;
+}
+
+.detail-panel > summary::-webkit-details-marker {
+  display: none;
+}
+
+.detail-panel > summary::after {
+  content: "";
+  width: .45em;
+  height: .45em;
+  flex-shrink: 0;
+  margin-inline: auto .15rem;
+  border-right: 2px solid var(--brand);
+  border-bottom: 2px solid var(--brand);
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.detail-panel[open] > summary::after {
+  transform: translateY(2px) rotate(225deg);
+}
+
+.detail-panel > summary span {
+  color: var(--text-2);
+  font-size: .8rem;
+  font-weight: 400;
+}
+
+.detail-panel summary:hover,
+.profile-descriptions summary:hover,
+.chosen-answer summary:hover {
+  color: var(--brand);
+}
+
+.panel-body {
+  min-width: 0;
+  padding: 0 clamp(1rem, 2.5vw, 1.65rem) 1.35rem;
+}
+
+.panel-body > .card,
+.panel-body .sem {
+  min-width: 0;
+  box-shadow: none;
+}
+
+.detail-panel > .panel-body:not(.grid) > .card:only-child {
+  border: 0;
+  padding: 0;
+}
+
+.picker {
+  margin-top: 0;
+}
+
+.picker .ctree li > details > summary {
+  padding: .45rem 0;
+  font-size: .92rem;
+}
+
+.picker .ctree button.node {
+  min-height: 2.25rem;
+}
+
+.course-reveal,
+.inner-panel {
+  margin: .6rem 0;
+}
+
+.course-reveal > summary {
+  color: var(--brand);
+}
+
+.course-reveal h4 {
+  margin-bottom: .3rem;
+}
+
+.course-reveal .dbar {
+  margin-block: .5rem;
+}
+
+.guide-content {
+  margin: 1rem auto 0;
+  max-width: 60rem;
+}
+
+.guide-content > section {
+  padding: clamp(1.25rem, 3vw, 2.25rem);
+}
+
+.guide-content .q {
+  font-size: clamp(1.1rem, 2vw, 1.35rem);
+  line-height: 1.3;
+  margin: 0 0 1rem;
+}
+
+.guide-content .bullet {
+  background: var(--brand);
+  color: var(--on-brand);
+}
+
+.guide-content .gstep::before {
+  background: var(--border);
+}
+
+.guide-content .gopt {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+  min-height: 3.5rem;
+}
+
+.guide-content .gopt::before {
+  content: "";
+  width: .8rem;
+  height: .8rem;
+  border: 1px solid var(--text-3);
+  border-radius: 100%;
+  flex-shrink: 0;
+}
+
+.guide-content .gopt.chosen::before {
+  background: var(--brand);
+  border-color: var(--brand);
+}
+
+.chosen-answer summary {
+  color: var(--text-2);
+  font-size: .9rem;
+}
+
+.chosen-answer summary span {
+  color: var(--brand);
+  margin-inline-start: .5rem;
+  text-decoration: underline;
+}
+
+.chosen-answer .gopts {
+  margin-top: .8rem;
+}
+
+.guide-result-name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .5rem;
+  justify-content: space-between;
+}
+
+#stab th button {
+  padding: .25rem;
+  color: inherit;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+#stab th[aria-sort] button {
+  color: var(--brand);
+}
+
+@media (max-width: 640px) {
+  .detail-panel > summary {
+    flex-wrap: wrap;
+    position: relative;
+    padding-inline-end: 2.3rem;
+  }
+
+  .detail-panel > summary::after {
+    position: absolute;
+    right: .95rem;
+    top: calc(50% - .25rem);
+  }
+
+  .detail-panel > summary span {
+    flex-basis: 100%;
+  }
+
+  .program-head .btn,
+  .guide-content .btn,
+  .picker .ctree button.node {
+    min-height: 2.5rem;
+  }
+
+  .panel-body .subj {
+    grid-template-columns: minmax(0, 1fr) 54px 24px;
+    gap: 6px;
+  }
+
+  .panel-body .bar-row,
+  #cdetail .bar-row {
+    gap: .4rem;
+  }
+
+  .panel-body .bar-row .lab,
+  #cdetail .bar-row .lab {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .panel-body .bar-row {
+    grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr) 42px;
+  }
+
+  #rdetail .rank {
+    grid-template-columns: 1.3rem minmax(0, 1fr);
+    gap: .25rem .6rem;
+  }
+
+  #rdetail .rank > div:last-child {
+    grid-column: 2;
+    max-width: 9rem;
+  }
+
+  .guide-content .gstep {
+    padding-left: 1.7rem;
+  }
+}

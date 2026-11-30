@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# System / edytory
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Lokalne ustawienia Claude Code (mogą zawierać dane prywatne)
+.claude/settings.local.json
+
+# Pliki tymczasowe
+*.tmp
+*.log
